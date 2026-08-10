@@ -16,11 +16,9 @@ jobs:
         uses: the-pr-agent/pr-agent@main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # ---- 模型配置区(可按需改) ----
-          config.model: "deepseek/deepseek-v4-pro"
-          config.fallback_models: '["deepseek/deepseek-v4-flash"]'
+          # 模型 key(按选定的厂商)
           DEEPSEEK.KEY: ${{ secrets.DEEPSEEK_KEY }}
-          # ---- 自动触发工具 ----
+          # 自动触发工具
           github_action_config.auto_review: "true"
           github_action_config.auto_describe: "true"
           github_action_config.auto_improve: "true"

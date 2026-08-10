@@ -1,0 +1,8 @@
+[config]
+model = "deepseek/deepseek-v4-flash"
+fallback_models = ["deepseek/deepseek-v4-pro"]
+response_language = "zh-CN"          # 评审评论用中文(可按需改/删)
+
+[pr_reviewer]
+extra_instructions = "重点关注安全漏洞、性能与错误处理。"
+num_code_suggestions = 5
